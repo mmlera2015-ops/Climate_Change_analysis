@@ -73,6 +73,14 @@ A dedicated project page for the Bushehr / Persian Gulf CMIP6 scenario diagrams,
 
 [Open the Persian Gulf project](Persian_Gulf_CMIP6_Climate_Projections/README.md)
 
+### 5. Bushehr Precipitation and Climate Teleconnections (1981–2025)
+
+This project assesses statistical relationships between monthly precipitation in Bushehr Province and three large-scale climate indices: ENSO (ONI), IOD (DMI), and NAO. The analysis covers 540 monthly records from January 1981 to December 2025 and includes descriptive statistics, zero-lag correlations, and lagged Pearson and Spearman correlations (0–6 months).
+
+The results show generally weak associations. NAO had the strongest simultaneous relationship with precipitation (Pearson r = 0.174; Spearman ρ = 0.196), while selected longer lags showed negative NAO associations. These are statistical associations and do not establish causality.
+
+[Open the Bushehr project page](Bushehr_ENSO_IOD_NAO_Precipitation_1981_2025/README.md)
+
 ## Repository Structure
 
 ```text
